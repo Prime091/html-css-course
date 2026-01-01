@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>
+      my form 2
+    </title>
+    <body>
+      <h1>Your Order</h1>
+      <form action="" method="post">
+      <div>
+        <div>
+          <label for="order-name">Name</label><br>
+          <input type="text" name="0rder-name" id="0rder-name" placeholder="e.g Okafor Chinenye" autofocus>
+        </div>
+        </div>
+        <div>
+          <label for="order-email">Email address</label><br>
+          <input type="email" name="order-email" id="order-email" 
+          disabled value="chuck@roundhouse.com">
+        </div>
+      </div><br>
+
+
+      <div>
+          <label for="order-address">
+            Address
+          </label><br>
+          <input type="text" name="order-address" id="order-address" placeholder="9 Augusta Street">
+          <input type="text" name="order-address2" id="order-address" placeholder="Suite 122">
+        </div><br>
+        <div>
+        <div>
+          <label for="order-city">City</label>  
+          <input type="text" name="0rder-city" id="order-city">
+        </div>
+
+
+        <div>
+            <label for="order-state">
+              State
+            </label>
+            <select name="order-state" id="order-state">
+              <option value="Anambra">Anambra</option>
+              <option value="Enugu">Enugu</option>
+              <option value="Rivers">Rivers</option>
+              <option value="lagos">Lagos</option>
+            </select>
+          </div>
+          <div>
+            <label for="order-zip">ZIP</label>
+            <input type="text" name="order-zip" id="order-zip">
+          </div>
+        </div><br>
+
+
+      <div>
+        <label>
+          What color samples should we send you</label>
+          <label for="white-sample">
+            <input type="checkbox" name="color-sample" id="sample-white" value="white" disabled>
+            White
+          </label>
+          <label for="sample-magenta">
+            <input type="checkbox" name="color-sample" id="sample-magenta" value="magenta">
+            Magenta
+          </label>
+          <label for="sample-burgundy">
+            <input type="checkbox" name="color-sample" id="sample-burgundy" value="burgundy">
+            Burgundy
+          </label>
+          <label for="sample-coral">
+             <input type="checkbox" name="color-sample" id="sample-coral" value="Coral">
+             Coral
+          </label>  
+          <label for="sample-charcoal">
+            <input type="checkbox" name="color-sample" id="sample-charcoal" value="charcoal">
+            Charcoal
+          </label>
+      </div><br>
+
+      <div>
+        <label>How large is your team</label>
+        <label for="team-small">
+        <input type="radio" name="team-size" id="team-small" value="1-5">
+        1-5</label>
+        <label for="team-medium">
+          <input type="radio" name="team-size" id="team-medium" value="6-10" checked>
+          6-10 
+        </label>
+        <label for="team-large">
+          <input type="radio" name="team-size" id="team-large" value="10+">
+          10+
+        </label><br><br>
+      </div>
+      
+        <label for="order-comment">Comments</label><br>
+        <textarea name="order-comments" id="orde-comment" cols="90" row="120"></textarea>
+        <br><br>
+        <div>
+      <label for="offer-sign-up">
+        <input type="checkbox" name="offer-sign-up" id="offer-sign-up">Sign-up for speacial offer
+      </label>
+    </div>
+        <!---use button element or input type submit or button-->
+      <button>Place order</button>
+      </form>
+
+
+      <!--use attribute "form" with the button element to specify-->
+    </body>
+  </head>
+</html>
